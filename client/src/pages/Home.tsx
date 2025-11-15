@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import PromoBar from "@/components/PromoBar";
 import Header from "@/components/Header";
+import SecondaryNav from "@/components/SecondaryNav";
 import HeroSection from "@/components/HeroSection";
 import CategoriesGrid from "@/components/CategoriesGrid";
 import PortfolioSlider from "@/components/PortfolioSlider";
@@ -21,6 +22,7 @@ export default function Home() {
     <div className="min-h-screen">
       <PromoBar />
       <Header onGetQuoteClick={scrollToQuote} />
+      <SecondaryNav />
       <HeroSection onGetQuoteClick={scrollToQuote} onExploreClick={() => {
         document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
       }} />
